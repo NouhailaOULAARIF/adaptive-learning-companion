@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+models_entraines/
+data/*.csv
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Divers
+.DS_Store
